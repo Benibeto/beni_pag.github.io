@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Mi Pasión</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Contáctame</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="curiosidades.html">Curiosidades</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Envíame un mensaje</h2>
+            <p>¿Tienes alguna pregunta sobre fotografía? ¿Quieres compartir tus fotos? ¡Escríbeme!</p>
+            
+            <!-- FORMULARIO DE CONTACTO (NO FUNCIONAL) -->
+            <form action="#" method="post">
+                <!-- Campo de texto: Nombre -->
+                <div>
+                    <label for="nombre">Nombre completo:</label><br>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+                
+                <!-- Campo de texto: Email -->
+                <div>
+                    <label for="email">Correo electrónico:</label><br>
+                    <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                </div>
+                
+                <!-- Botones de opción (radio) -->
+                <div>
+                    <p>Tipo de mensaje:</p>
+                    <input type="radio" id="sugerencia" name="tipo" value="sugerencia">
+                    <label for="sugerencia">💡 Sugerencia</label><br>
+                    
+                    <input type="radio" id="duda" name="tipo" value="duda">
+                    <label for="duda">❓ Duda sobre fotografía</label><br>
+                    
+                    <input type="radio" id="colaboracion" name="tipo" value="colaboracion">
+                    <label for="colaboracion">🤝 Colaboración</label><br>
+                </div>
+                
+                <!-- Casillas de verificación (checkbox) -->
+                <div>
+                    <input type="checkbox" id="newsletter" name="newsletter" value="si">
+                    <label for="newsletter">Quiero recibir el newsletter con consejos de fotografía</label><br>
+                    
+                    <input type="checkbox" id="terminos" name="terminos" value="si" required>
+                    <label for="terminos">Acepto los términos y condiciones</label><br>
+                </div>
+                
+                <!-- Área de texto (textarea) -->
+                <div>
+                    <label for="mensaje">Tu mensaje:</label><br>
+                    <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu mensaje..."></textarea>
+                </div>
+                
+                <!-- Botón de envío -->
+                <div>
+                    <button type="submit">📨 Enviar mensaje</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <address>
+            📧 email: fotos@misafotos.com
+        </address>
+    </footer>
+</body>
+</html>
